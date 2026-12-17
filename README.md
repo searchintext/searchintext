@@ -1,33 +1,15 @@
-<img src="./kwilex.svg" width="100%" alt="kwilex · UI/UX designer and developer · Clawd and Codex">
+<img src="./skyline.png" width="100%" alt="Kwilex · UI/UX designer and front-end developer · Codex and Clawd above a city at dusk">
 
-I started in UI/UX design. I still work out the details in Figma before I open my editor, especially how a screen should respond to a click or a keyboard shortcut.
+I started out in UI/UX design. I sketch interfaces in Figma and build them in Vue and Flutter.
 
 [Telegram ↗](https://t.me/usadsgn) &nbsp; · &nbsp; [Repositories ↗](https://github.com/rukwilex?tab=repositories)
 
-### Featured project
+<img src="./tools.png" width="100%" alt="Figma, Vue, JavaScript, Pinia, Vite, Flutter, Python, Java and Git">
 
-<a href="https://github.com/rukwilex/warpgate"><img align="left" src="./warpgate.png" width="54" height="54" alt="Warpgate"></a>
+<a href="https://github.com/rukwilex/warpgate"><img src="./warpgate.png" width="100%" alt="Warpgate · SSH and SFTP for desktop and mobile · 45 commits from November 2 to 9, 2026"></a>
 
-**[Warpgate ↗](https://github.com/rukwilex/warpgate)**<br>
-<sub>SSH &amp; SFTP · macOS, Windows, Linux, iOS and Android</sub>
+[Warpgate ↗](https://github.com/rukwilex/warpgate) puts a terminal next to your files. You can copy files directly between servers and share one SSH connection across several panes.
 
-Keep a terminal open next to your files and copy them directly between servers. Warpgate shares one SSH connection across all the panes for each host.
+<img src="./stats.png" width="100%" alt="GitHub snapshot · 57 commits in the last year, 2 stars, 1 pull request and 1 issue. Dart accounts for 81% of the code.">
 
-<a href="https://github.com/rukwilex/warpgate/commits/main/"><img alt="Last commit to Warpgate" src="https://img.shields.io/github/last-commit/rukwilex/warpgate?label=Last%20commit&labelColor=25313C&color=335385"></a>
-<a href="https://github.com/rukwilex/warpgate/stargazers"><img alt="Warpgate stars" src="https://img.shields.io/github/stars/rukwilex/warpgate?label=Stars&labelColor=25313C&color=335385"></a>
-<a href="https://github.com/rukwilex/warpgate/issues"><img alt="Open issues in Warpgate" src="https://img.shields.io/github/issues/rukwilex/warpgate?label=Open%20issues&labelColor=25313C&color=335385"></a>
-
-### Toolkit
-
-<img src="./kwilex-stack.svg" width="368" height="32" alt="Figma, Vue, JavaScript, Pinia, Vite, Flutter, Python, Java and Git">
-
-<sub>Figma · Vue · JavaScript · Pinia · Vite · Flutter · Python · Java · Git</sub>
-
-### GitHub activity
-
-<p align="center">
-  <img align="top" width="55%" alt="GitHub profile statistics" src="https://github-stats-extended.vercel.app/api?username=rukwilex&show_icons=true&hide_border=true&hide_rank=true&bg_color=101217&title_color=9bc3ff&icon_color=fa956d&text_color=dbe5f4">
-  <img align="top" width="43%" alt="Languages by code size in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rukwilex&layout=compact&hide_border=true&bg_color=101217&title_color=9bc3ff&text_color=dbe5f4">
-</p>
-
-[View contribution activity ↗](https://github.com/rukwilex#js-contribution-activity)
+<sub>December 2026 snapshot · <a href="https://github.com/rukwilex#js-contribution-activity">View activity ↗</a></sub>
