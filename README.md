@@ -1,45 +1,33 @@
-<div align="center">
+<img src="./kwilex.svg" width="100%" alt="kwilex · UI/UX designer and developer · Clawd and Codex">
 
-# kwilex
+I started in UI/UX design. I still work out the details in Figma before I open my editor, especially how a screen should respond to a click or a keyboard shortcut.
 
-**UI/UX designer & front-end developer**
-
-<a href="https://t.me/usadsgn"><img alt="Telegram @usadsgn" src="https://img.shields.io/badge/Telegram-%40usadsgn-087F78?logo=telegram&logoColor=white&labelColor=25313C"></a>
-<a href="https://github.com/rukwilex?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/rukwilex?label=Followers&logo=github&logoColor=white&labelColor=25313C&color=087F78"></a>
-
-</div>
-
-I started out in UI/UX design. These days I sketch layouts in Figma, prototype how they’ll feel to use, and build them in Vue.
+[Telegram ↗](https://t.me/usadsgn) &nbsp; · &nbsp; [Repositories ↗](https://github.com/rukwilex?tab=repositories)
 
 ### Featured project
 
-<a href="https://github.com/rukwilex/warpgate"><img align="left" width="48" height="48" alt="Flutter" src="https://skillicons.dev/icons?i=flutter"></a>
+<a href="https://github.com/rukwilex/warpgate"><img align="left" src="./warpgate.png" width="54" height="54" alt="Warpgate"></a>
 
 **[Warpgate ↗](https://github.com/rukwilex/warpgate)**<br>
-<sub>SSH &amp; SFTP client · macOS, Windows, Linux, iOS and Android</sub>
+<sub>SSH &amp; SFTP · macOS, Windows, Linux, iOS and Android</sub>
 
-Open terminals and file browsers side by side, run commands from a single palette, and copy files directly between servers. Panes connected to the same host share one SSH connection.
+Keep a terminal open next to your files and copy them directly between servers. Warpgate shares one SSH connection across all the panes for each host.
 
-<a href="https://github.com/rukwilex/warpgate/commits/main/"><img alt="Last commit to Warpgate" src="https://img.shields.io/github/last-commit/rukwilex/warpgate?label=Last%20commit&labelColor=25313C&color=087F78"></a>
-<a href="https://github.com/rukwilex/warpgate/stargazers"><img alt="Warpgate stars" src="https://img.shields.io/github/stars/rukwilex/warpgate?label=Stars&labelColor=25313C&color=087F78"></a>
-<a href="https://github.com/rukwilex/warpgate/issues"><img alt="Open issues in Warpgate" src="https://img.shields.io/github/issues/rukwilex/warpgate?label=Open%20issues&labelColor=25313C&color=087F78"></a>
+<a href="https://github.com/rukwilex/warpgate/commits/main/"><img alt="Last commit to Warpgate" src="https://img.shields.io/github/last-commit/rukwilex/warpgate?label=Last%20commit&labelColor=25313C&color=335385"></a>
+<a href="https://github.com/rukwilex/warpgate/stargazers"><img alt="Warpgate stars" src="https://img.shields.io/github/stars/rukwilex/warpgate?label=Stars&labelColor=25313C&color=335385"></a>
+<a href="https://github.com/rukwilex/warpgate/issues"><img alt="Open issues in Warpgate" src="https://img.shields.io/github/issues/rukwilex/warpgate?label=Open%20issues&labelColor=25313C&color=335385"></a>
 
 ### Toolkit
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,vue,js,pinia,vite,flutter,python,java,git&theme=dark">
-  <img width="420" alt="Figma, Vue, JavaScript, Pinia, Vite, Flutter, Python, Java and Git" src="https://skillicons.dev/icons?i=figma,vue,js,pinia,vite,flutter,python,java,git&theme=light">
-</picture>
+<img src="./kwilex-stack.svg" width="368" height="32" alt="Figma, Vue, JavaScript, Pinia, Vite, Flutter, Python, Java and Git">
 
-| Design | Front end | Apps & tools |
-| --- | --- | --- |
-| Figma, wireframes, prototypes, design systems | Vue, Composition API, JavaScript, Pinia, Vue Router, Vite | Flutter, Python, Java, Git |
+<sub>Figma · Vue · JavaScript · Pinia · Vite · Flutter · Python · Java · Git</sub>
 
 ### GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rukwilex&bg_color=0d1117&color=9daab8&line=43c6b4&point=9de6da&area=true&area_color=218e83&hide_border=true&hide_title=true">
-  <img width="100%" alt="Daily GitHub contributions by rukwilex" src="https://github-readme-activity-graph.vercel.app/graph?username=rukwilex&bg_color=ffffff&color=526171&line=087f78&point=114f4d&area=true&area_color=70d6c5&hide_border=true&hide_title=true">
-</picture>
+<p align="center">
+  <img width="55%" alt="GitHub profile statistics" src="https://github-stats-extended.vercel.app/api?username=rukwilex&show_icons=true&hide_border=true&hide_rank=true&bg_color=101217&title_color=9bc3ff&icon_color=fa956d&text_color=dbe5f4">
+  <img width="43%" alt="Languages by code size in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rukwilex&layout=compact&hide_border=true&bg_color=101217&title_color=9bc3ff&text_color=dbe5f4">
+</p>
 
-<sub>[All repositories ↗](https://github.com/rukwilex?tab=repositories) &nbsp; · &nbsp; [Message me on Telegram ↗](https://t.me/usadsgn)</sub>
+<img width="100%" alt="Daily contributions by rukwilex" src="https://github-readme-activity-graph.vercel.app/graph?username=rukwilex&bg_color=101217&color=bfc9dc&line=89bcff&point=fa956d&area=true&area_color=406dba&hide_border=true&hide_title=true">
