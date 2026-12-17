@@ -26,8 +26,8 @@ Keep a terminal open next to your files and copy them directly between servers. 
 ### GitHub activity
 
 <p align="center">
-  <img width="55%" alt="GitHub profile statistics" src="https://github-stats-extended.vercel.app/api?username=rukwilex&show_icons=true&hide_border=true&hide_rank=true&bg_color=101217&title_color=9bc3ff&icon_color=fa956d&text_color=dbe5f4">
-  <img width="43%" alt="Languages by code size in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rukwilex&layout=compact&hide_border=true&bg_color=101217&title_color=9bc3ff&text_color=dbe5f4">
+  <img align="top" width="55%" alt="GitHub profile statistics" src="https://github-stats-extended.vercel.app/api?username=rukwilex&show_icons=true&hide_border=true&hide_rank=true&bg_color=101217&title_color=9bc3ff&icon_color=fa956d&text_color=dbe5f4">
+  <img align="top" width="43%" alt="Languages by code size in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rukwilex&layout=compact&hide_border=true&bg_color=101217&title_color=9bc3ff&text_color=dbe5f4">
 </p>
 
-<img width="100%" alt="Daily contributions by rukwilex" src="https://github-readme-activity-graph.vercel.app/graph?username=rukwilex&bg_color=101217&color=bfc9dc&line=89bcff&point=fa956d&area=true&area_color=406dba&hide_border=true&hide_title=true">
+[View contribution activity ↗](https://github.com/rukwilex#js-contribution-activity)

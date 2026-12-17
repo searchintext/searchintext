@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
+<defs>
+<radialGradient id="bg" cx="80%" cy="50%" r="70%"><stop stop-color="#26334c"/><stop offset="1" stop-color="#101217"/></radialGradient>
+<linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#b9efff"/><stop offset="1" stop-color="#5795ff"/></linearGradient>
+<pattern id="grid" width="40" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 20 0 40 12 20 24Z" fill="none" stroke="#94bfff" opacity=".14"/></pattern>
+<clipPath id="cut"><rect width="960" height="240" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#cut)">
+<rect width="960" height="240" fill="url(#bg)"/>
+<path d="M420 240 820 0H960V240Z" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="53" y="65" fill="#9bc3ff" font-size="14" font-weight="bold" letter-spacing="3">UI/UX DESIGNER  +  DEVELOPER</text>
+<text x="48" y="148" font-size="88" font-weight="bold" letter-spacing="-5" fill="#fafafa">kwilex<tspan fill="#fa956d">.</tspan></text>
+<text x="53" y="193" font-size="19" fill="#bfc9dc">Interface design  /  Vue.js  /  Flutter</text>
+</g>
+<g transform="translate(584 91) skewY(9)">
+<path fill="#9d432f" d="M0 0h100v60H90v20H80V60H70v20H60V60H40v20H30V60H20v20H10V60H0Z" transform="translate(12 -8)"/>
+<path fill="#cb6245" d="M100 0l16 -12v60l-16 12Z"/>
+<path fill="#ffbb92" d="M0 0l16 -12h100L100 0Z"/>
+<path fill="#f28a63" d="M0 0h100v30h12v14h-12v16H90v20H80V60H70v20H60V60H40v20H30V60H20v20H10V60H0V44h-12V30H0Z"/>
+<path fill="#241e23" d="M18 19h9v16h-9zm55 0h9v16h-9z"/>
+</g>
+<g transform="translate(763 82) skewY(-10)">
+<rect x="10" y="7" width="114" height="96" rx="26" fill="#3564af"/>
+<rect width="114" height="96" rx="26" fill="url(#glass)" stroke="#c5ebff" stroke-width="2"/>
+<path d="M30 30l19 18-19 18m30-1h23" stroke="#11274a" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="monospace" font-size="14" letter-spacing="2" text-anchor="middle"><text x="635" y="211" fill="#ffb291">CLAWD</text><text x="825" y="211" fill="#aed6ff">CODEX</text></g>
+</g></svg>
